@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redline Lap</title>
+<meta name="description" content="Циферблат для Amazfit: секунди запалюються по колу. Watch face for Amazfit: seconds light up around the dial.">
+<meta property="og:title" content="Redline Lap">
+<meta property="og:description" content="Циферблат для Amazfit. Watch face for Amazfit. Free, install by QR.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kordex-den.github.io/trex-watchfaces/">
+<meta property="og:image" content="https://kordex-den.github.io/trex-watchfaces/media/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff4438">
+<link rel="icon" href="media/icon.png">
+<style>
+@font-face{font-family:Head;font-weight:600;font-display:swap;src:url(fonts/head-latin-600.woff2);unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Head;font-weight:600;font-display:swap;src:url(fonts/head-cyrillic-600.woff2);unicode-range:U+400-45F,U+490-491}
+@font-face{font-family:Head;font-weight:800;font-display:swap;src:url(fonts/head-latin-800.woff2);unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Head;font-weight:800;font-display:swap;src:url(fonts/head-cyrillic-800.woff2);unicode-range:U+400-45F,U+490-491}
+@font-face{font-family:Text;font-weight:400;font-display:swap;src:url(fonts/text-latin-400.woff2);unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Text;font-weight:400;font-display:swap;src:url(fonts/text-cyrillic-400.woff2);unicode-range:U+400-45F,U+490-491}
+@font-face{font-family:Text;font-weight:500;font-display:swap;src:url(fonts/text-latin-500.woff2);unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Text;font-weight:500;font-display:swap;src:url(fonts/text-cyrillic-500.woff2);unicode-range:U+400-45F,U+490-491}
+:root{color-scheme:dark;--red:#ff4438;--ink:#0b0b0c;--cream:#f6e6cf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.55 Text,system-ui,sans-serif;overflow-x:clip}
+html[lang=uk] [lang=en],html[lang=en] [lang=uk]{display:none}
+h1,h2{font-family:Head,Impact,sans-serif;font-weight:800;margin:0;line-height:.95;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0;max-width:60ch}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px)}
+.in{max-width:1120px;margin:auto}
+.hero{background:var(--red);color:var(--ink);padding-top:18px}
+.top{display:flex;justify-content:flex-end;gap:4px}
+.top button{font:500 16px Text,sans-serif;color:var(--ink);background:none;border:0;border-radius:99px;min-width:48px;min-height:44px;cursor:pointer}
+.top [aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+h1{font-size:clamp(76px,13vw,168px);line-height:.82}
+.hero p{font-size:20px;line-height:1.45;margin-top:34px;max-width:34ch}
+.go{display:inline-block;margin-top:26px;background:var(--ink);color:var(--cream);font-weight:500;padding:14px 26px;border-radius:99px;text-decoration:none}
+.dial{width:100%;max-width:540px;margin:auto;aspect-ratio:1;border-radius:50%;background:#000;padding:2.2%;box-shadow:0 0 0 clamp(8px,1.4vw,14px) #1d1c1b}
+.dial video{display:block;width:100%;height:100%;border-radius:50%}
+html[lang=uk] video[lang=en],html[lang=en] video[lang=uk]{display:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.qr{background:#fff;border-radius:18px;padding:14px;max-width:380px;width:100%;justify-self:center;color:#0b0b0c;text-align:center;font-weight:500}
+.qr img{display:block;width:100%;height:auto;image-rendering:pixelated}
+ol{margin:26px 0 0;padding-left:1.3em;display:grid;gap:14px}ol li::marker{color:var(--red);font-weight:500}
+.tip{margin-top:24px;color:#c9bda9}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.links a,.links button{font:500 16px Text,sans-serif;color:var(--cream);background:none;border:2px solid #57504a;border-radius:99px;padding:10px 20px;min-height:46px;text-decoration:none;cursor:pointer}
+.light{background:var(--cream);color:var(--ink)}
+.light ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:4px 32px;white-space:nowrap;font:600 27px/1.35 Head,sans-serif}
+.light p{margin-top:26px}
+dl{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:26px 40px}
+dt{font:600 27px/1.1 Head,sans-serif;color:var(--red)}dd{margin:6px 0 0}
+footer{color:#a99f90;font-size:15px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.hero .dial{max-width:420px}}
+</style>
+<header class="band hero"><div class="in">
+<div class="top"><button id="uk">УКР</button><button id="en">ENG</button></div>
+<div class="split">
+<div><h1>Redline Lap</h1>
+<p lang="uk">Секунди запалюються одна за одною, і щохвилини шкала проходить повне коло. Безкоштовний циферблат для Amazfit.</p>
+<p lang="en">Seconds light up one by one, and every minute the scale completes a full lap. A free watch face for Amazfit.</p>
+<a class="go" href="#install"><span lang="uk">Встановити</span><span lang="en">Install</span></a></div>
+<div class="dial"><video lang="uk" src="media/dial-uk.mp4" poster="media/dial-uk.jpg" autoplay muted loop playsinline aria-label="Циферблат Redline Lap"></video><video lang="en" src="media/dial-en.mp4" poster="media/dial-en.jpg" autoplay muted loop playsinline aria-label="Redline Lap watch face"></video></div>
+</div></div></header>
+<section class="band" id="install"><div class="in split">
+<div>
+<h2><span lang="uk">Встановлення за QR-кодом</span><span lang="en">Install by QR code</span></h2>
+<ol lang="uk"><li>Відкрийте цю сторінку на комп’ютері або іншому екрані.</li><li>На телефоні: Zepp, «Профіль», «Налаштування», «Про застосунок». Натисніть 7 разів на логотип Zepp, увімкнеться режим розробника.</li><li>У профілі відкрийте свій годинник, унизу виберіть «Режим розробника», потім сканер.</li><li>Наведіть камеру на код і підтвердьте встановлення.</li></ol>
+<ol lang="en"><li>Open this page on a computer or another screen.</li><li>On your phone: Zepp, Profile, Settings, About. Tap the Zepp logo 7 times to turn on developer mode.</li><li>In Profile, open your watch, choose Developer Mode at the bottom, then the scanner.</li><li>Point the camera at the code and confirm the install.</li></ol>
+<p class="tip" lang="uk">Код читає тільки сканер у Zepp. Звичайна камера його не відкриє. Назви пунктів у вашій версії Zepp можуть трохи відрізнятися.</p>
+<p class="tip" lang="en">Only the scanner inside Zepp can read this code. A regular camera app will not open it. Menu names may differ slightly in your version of Zepp.</p>
+<div class="links"><button id="share"><span lang="uk">Надіслати сторінку собі</span><span lang="en">Send this page to yourself</span></button><a href="media/qr.png" download="Redline-Lap-QR.png"><span lang="uk">Зберегти QR-код</span><span lang="en">Save QR code</span></a></div>
+</div>
+<div class="qr"><img src="media/qr.png" width="686" height="686" alt="QR: Redline Lap 1.3.0">Redline Lap 1.3.0</div>
+</div></section>
+<section class="band light"><div class="in">
+<h2><span lang="uk">Для яких годинників</span><span lang="en">Which watches it fits</span></h2>
+<ul><li>T-Rex 3 Pro 48 mm<li>T-Rex 3<li>T-Rex Ultra 2<li>Balance 2<li>Balance 2 XT<li>Balance 3<li>Balance 3 Ti<li>Balance Ultra<li>Cheetah 2 Ultra<li>Active Max</ul>
+<p lang="uk">Перевірено на T-Rex 3 Pro 48 мм. На інших моделях із цього списку екран такий самий, але на самих годинниках циферблат ще не перевіряли. T-Rex 3 Pro 44 мм не підходить.</p>
+<p lang="en">Tested on the T-Rex 3 Pro 48 mm. The other models listed have the same screen, but the face has not been tried on them yet. The T-Rex 3 Pro 44 mm is not supported.</p>
+</div></section>
+<section class="band"><div class="in">
+<h2><span lang="uk">Що вміє</span><span lang="en">What it does</span></h2>
+<dl lang="uk"><div><dt>Усе на одному екрані</dt><dd>Час, дата, погода, батарея, пульс, кроки та стрес.</dd></div><div><dt>Дотики</dt><dd>Час відкриває таймер, дата календар, а пульс, кроки, стрес і погода свої екрани.</dd></div><div><dt>Три кольори</dt><dd>Червоний, блакитний і зелений. Натисніть і тримайте циферблат, потім виберіть редагування.</dd></div><div><dt>AOD</dt><dd>Час контуром, дата й відсоток батареї, щоб менше витрачати заряд.</dd></div><div><dt>Дві мови</dt><dd>Українська або англійська, залежно від мови годинника.</dd></div></dl>
+<dl lang="en"><div><dt>Everything at a glance</dt><dd>Time, date, weather, battery, pulse, steps and stress.</dd></div><div><dt>Tap zones</dt><dd>Time opens the timer, the date opens the calendar, and pulse, steps, stress and weather open their own screens.</dd></div><div><dt>Three colours</dt><dd>Red, blue and green. Press and hold the face, then choose edit.</dd></div><div><dt>Always-on display</dt><dd>Outlined time, the date and battery percent, to use less power.</dd></div><div><dt>Two languages</dt><dd>Ukrainian or English, following the language of your watch.</dd></div></dl>
+</div></section>
+<footer class="band" style="padding-top:0"><div class="in">
+<p lang="uk">Незалежний проєкт, не пов’язаний з Amazfit чи Zepp Health. Назви годинників належать їхнім власникам.</p>
+<p lang="en">An independent project, not affiliated with Amazfit or Zepp Health. Watch names belong to their owners.</p>
+</div></footer>
+<script>
+{const $=i=>document.getElementById(i),root=document.documentElement;
+const set=l=>{root.lang=l;for(const i of['uk','en'])$(i).setAttribute('aria-pressed',i===l);for(const v of document.querySelectorAll('video'))v.lang===l&&!matchMedia('(prefers-reduced-motion:reduce)').matches?v.play().catch(()=>{}):v.pause()};
+const q=new URLSearchParams(location.search).get('lang');
+set(q==='en'||q==='uk'?q:/^(uk|ru)/.test(navigator.language)?'uk':'en');
+for(const i of['uk','en'])$(i).onclick=()=>set(i);
+$('share').onclick=async()=>{const u=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'Redline Lap',url:u});else{await navigator.clipboard.writeText(u);$('share').textContent=root.lang==='uk'?'Посилання скопійовано':'Link copied'}}catch(e){}}}
+</script>
+</html>
