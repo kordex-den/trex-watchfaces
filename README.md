@@ -1,7 +1,7 @@
 # Циферблати для Amazfit · Amazfit watch faces
 
-Безкоштовні циферблати для годинників Amazfit з круглим екраном 480 × 480. Українська та англійська мови, встановлення за QR-кодом.
-Free watch faces for Amazfit watches with a round 480 × 480 screen. Ukrainian and English, installed by QR code.
+Безкоштовні циферблати для годинників Amazfit з круглим екраном (480, 466 або 454 точки). Українська та англійська мови, встановлення за QR-кодом.
+Free watch faces for Amazfit watches with a round screen (480, 466 or 454 pixels). Ukrainian and English, installed by QR code.
 
 | | Сторінка й QR-код · Page and QR code |
 |---|---|
@@ -21,10 +21,10 @@ Free watch faces for Amazfit watches with a round 480 × 480 screen. Ukrainian a
 
 ## Годинники · Watches
 
-T-Rex 3 Pro 48 mm, T-Rex 3, T-Rex Ultra 2, Balance 2, Balance 2 XT, Balance 3, Balance 3 Ti, Balance Ultra, Cheetah 2 Ultra, Active Max.
+T-Rex 3 Pro 48 mm, T-Rex 3, T-Rex Ultra 2, Balance 2, Balance 2 XT, Balance 3, Balance 3 Ti, Balance Ultra, Cheetah 2 Ultra, Active Max, T-Rex 3 Pro 44 mm, Active 3 Premium, Active 2 (round), Cheetah 2 Pro, GTR 4, Cheetah (round), T-Rex Ultra.
 
-Перевірено на T-Rex 3 Pro 48 мм. Інші моделі мають такий самий екран, але на них ще не перевіряли.
-Tested on the T-Rex 3 Pro 48 mm. The other models have the same screen but have not been tried yet.
+Перевірено на T-Rex 3 Pro 48 мм. На інших моделях перевірено лише на комп’ютері.
+Tested on the T-Rex 3 Pro 48 mm. The other models have only been checked on a computer.
 
 Незалежний проєкт, не пов’язаний з Amazfit чи Zepp Health.
 An independent project, not affiliated with Amazfit or Zepp Health.
