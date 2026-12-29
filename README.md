@@ -13,6 +13,10 @@ Free watch faces for Amazfit watches with a round screen (480, 466 or 454 pixels
 
 ![Redline Lap](media/share.jpg)
 
+Угорі звичайний екран, унизу AOD. Screen on above, always-on display below.
+
+![Redline Lap: кольори та AOD](media/aod-uk.jpg)
+
 **Українською.** Секунди запалюються по колу, щохвилини нове коло. Час, дата, погода, батарея, пульс, кроки та стрес. **Колір змінюється в налаштуваннях: червоний, блакитний або зелений** (натисніть і тримайте циферблат, потім редагування). Дотики відкривають таймер, календар, погоду, пульс, кроки та стрес. AOD: час контуром, дата й батарея.
 
 **English.** Seconds light up around the dial, a new lap every minute. Time, date, weather, battery, pulse, steps and stress. **Change the colour in settings: red, blue or green** (press and hold the watch face, then edit). Taps open the timer, calendar, weather, pulse, steps and stress. Always-on display: outlined time, date and battery.
