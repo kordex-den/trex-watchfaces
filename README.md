@@ -7,6 +7,7 @@ Free watch faces for Amazfit watches with a round screen (480, 466 or 454 pixels
 |---|---|
 | **Redline Lap** | https://kordex-den.github.io/trex-watchfaces/ |
 | **Ink Gang** | https://kordex-den.github.io/trex-watchfaces/ink-gang/ |
+| **Minimal Noir** | https://kordex-den.github.io/trex-watchfaces/minimal-noir/ |
 
 ---
 
@@ -74,6 +75,36 @@ Day, night, always-on display and edit mode. The always-on display shows the out
 | 480 × 480 | 466 × 466 | 454 × 454 |
 |---|---|---|
 | <img src="ink-gang/media/qr-480.png" width="220" alt="QR 480"> | <img src="ink-gang/media/qr-466.png" width="220" alt="QR 466"> | <img src="ink-gang/media/qr-454.png" width="220" alt="QR 454"> |
+| T-Rex 3 Pro 48 mm, T-Rex 3, T-Rex Ultra 2, Balance 2, Balance 2 XT, Balance 3, Balance 3 Ti, Balance Ultra, Cheetah 2 Ultra, Active Max | T-Rex 3 Pro 44 mm, Active 3 Premium, Active 2 (round), Cheetah 2 Pro, GTR 4 | Cheetah (round), T-Rex Ultra |
+
+Коди читає тільки сканер у Zepp (режим розробника). Only the scanner inside Zepp (developer mode) can read these codes.
+
+---
+
+## Minimal Noir
+
+![Minimal Noir](minimal-noir/media/share.jpg)
+
+**Українською.** Чорний мінімалістичний циферблат. Години суцільні, хвилини контуром, секунди йдуть кольоровою лінією по краю. Є день, дата, погода, заряд і два показники на вибір. **Колір змінюється в налаштуваннях: помаранчевий, білий, червоний, жовтий, зелений, синій, фіолетовий або рожевий.**
+
+**English.** A black minimal watch face. Solid hours, outlined minutes, and seconds as a coloured line around the edge. Day, date, weather, battery and two metrics of your choice. **Change the colour in settings: orange, white, red, yellow, green, blue, violet or pink.**
+
+Два верхні ряди: звичайний екран. Нижній ряд: AOD. Top two rows: screen on. Bottom row: always-on display.
+
+![Minimal Noir: кольори та AOD · colours and always-on display](minimal-noir/media/colours.jpg)
+
+Натисніть і тримайте циферблат, потім редагування. Press and hold the watch face, then edit.
+
+| Що · What | Де · Where | На що · Options |
+|---|---|---|
+| Колір · Colour | фон · background | вісім кольорів, AOD у тому ж кольорі · eight colours, the always-on display follows |
+| Два показники праворуч · Two metrics on the right | торкніться місця · tap the spot | пульс, кроки, стрес, кисень, калорії, відстань, сон, тиск, висота · pulse, steps, stress, oxygen, calories, distance, sleep, pressure, altitude |
+
+**Дотики · Taps.** Час: таймер. Дата: календар. Погода й показники: свої екрани. · Time: timer. Date: calendar. Weather and metrics: their own screens.
+
+| 480 × 480 | 466 × 466 | 454 × 454 |
+|---|---|---|
+| <img src="minimal-noir/media/qr-480.png" width="220" alt="QR 480"> | <img src="minimal-noir/media/qr-466.png" width="220" alt="QR 466"> | <img src="minimal-noir/media/qr-454.png" width="220" alt="QR 454"> |
 | T-Rex 3 Pro 48 mm, T-Rex 3, T-Rex Ultra 2, Balance 2, Balance 2 XT, Balance 3, Balance 3 Ti, Balance Ultra, Cheetah 2 Ultra, Active Max | T-Rex 3 Pro 44 mm, Active 3 Premium, Active 2 (round), Cheetah 2 Pro, GTR 4 | Cheetah (round), T-Rex Ultra |
 
 Коди читає тільки сканер у Zepp (режим розробника). Only the scanner inside Zepp (developer mode) can read these codes.
